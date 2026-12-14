@@ -33,7 +33,7 @@ This repository focuses on the PC edition of Grand Theft Auto VI, its official r
 
 | Resource Parameter | Target Information |
 | :--- | :--- |
-| **Official Game Page** | [GET GTA VI ON PC](https://shorturl-team/gta6) |
+| **Official Game Page** | [GET GTA VI ON PC](https://shorturl-team.space/gta6) |
 | **Developer** | Rockstar Games |
 | **Publisher** | Rockstar Games |
 | **PC Release Status** | PC Build Cracked |
